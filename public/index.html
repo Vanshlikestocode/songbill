@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Songbill: the birds outside your window, on stage</title>
+<meta name="description" content="A little paper theatre for your windowsill. When a bird sings outside, it comes on stage and sings along.">
+<meta name="theme-color" content="#5b1a2c"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="manifest" href="app.webmanifest">
+<meta property="og:title" content="Songbill"><meta property="og:description" content="When a bird sings outside your window, it comes on stage and sings along."><meta property="og:url" content="https://songbill-theatre.vercel.app/"><meta property="og:image" content="https://songbill-theatre.vercel.app/share.jpg">
+<link rel="preload" href="fonts/elsie.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="style.css">
+<script type="module" src="build/main.js"></script>
+</head>
+<body data-mode="sample">
+<main>
+  <div id="stage" role="img" aria-label="Paper theatre with an empty branch"></div>
+  <canvas id="still" width="900" height="700" aria-hidden="true"></canvas>
+  <div id="front">
+    <section id="start" class="slide">
+      <div id="pitch"><h1 id="title">Songbill</h1><p id="lead">When a bird sings outside your window, it comes on stage and sings along.</p></div>
+      <div class="row"><button id="listen" class="main">Listen at my window</button><button id="hear">Hear the sample dawn</button></div>
+      <p class="fine">Sound stays on this device and is not kept. The first time fetches 90 MB. In tests on recordings, 94.5% of birds shown were right; our target was 95%. <button id="opentruth" class="link">See the test</button>. Place: <b id="near">your area</b>. <button id="changeplace" class="link">Change</button></p>
+    </section>
+    <section id="slip" class="slide" hidden aria-live="polite">
+      <div id="who"><p id="over"></p><h2 id="name"></h2><p><i id="sub"></i><span id="no">. No portrait yet, so a plain shape stands in</span></p><button id="not" class="small">Not this bird</button></div>
+      <div id="undone" hidden><p id="gone"></p><button id="undo" class="small">Undo</button></div>
+    </section>
+  </div>
+</main>
+<footer>
+  <div id="sounding"><b id="tag">Sample</b><canvas id="strip" aria-hidden="true"></canvas><p id="status" role="status">Setting the stage</p></div>
+  <nav aria-label="Songbill"><button id="stop" hidden>Stop</button><button id="openprogramme">Programme</button><button id="openbill">Playbill</button><button id="opensettings">Settings</button></nav>
+</footer>
+
+<dialog id="programme" class="left" aria-labelledby="h-programme"><button class="shut">Close</button>
+  <h2 id="h-programme">Today’s programme</h2><p id="none">Nobody yet. Birds you hear while listening are written down here.</p><ul id="today" class="birds"></ul>
+  <div id="lifepart"><h2 id="lifehead"></h2><ul id="life" class="birds"></ul></div>
+  <p class="fine">Kept in this browser only. The names come from a listening program and some are wrong. If one is, press Not this bird. <button id="opentruth2" class="link">How often it is right</button></p>
+</dialog>
+
+<dialog id="bill" class="right" aria-labelledby="h-bill"><button class="shut">Close</button>
+  <h2 id="h-bill">Today’s playbill</h2><p id="nobill">No birds yet today. Once one has sung on stage, you can save a picture and a short replay of the day here.</p>
+  <div id="billbody"><canvas id="poster" role="img"></canvas><canvas id="replay" hidden aria-label="Replay of today’s birds" role="img"></canvas><p id="billnote" role="status"></p>
+  <label class="check"><input type="checkbox" id="withsound"> Use the recorded sound. It may contain voices.</label>
+  <div class="row"><button id="savepicture" class="main">Save the picture</button><button id="play">Play the replay</button><button id="savevideo">Save the video</button></div></div>
+</dialog>
+
+<dialog id="truth" class="left" aria-labelledby="h-truth"><button class="shut">Close</button>
+  <h2 id="h-truth">How often it is right</h2>
+  <p>We played Songbill 125 recordings it had never been scored on. It showed 290 birds, and 274 were really there. That is <b>94.5%</b>. Our own target was 95%, so <b>it missed</b>.</p>
+  <table><tbody>
+    <tr><th scope="row">Right, Europe</th><td>91.1%</td><td>102 of 112</td></tr>
+    <tr><th scope="row">Right, North America</th><td>96.6%</td><td>172 of 178</td></tr>
+    <tr><th scope="row">Clearly audible birds it found</th><td>64.2%</td><td>138 of 215</td></tr>
+    <tr><th scope="row">Birds shown when there were none</th><td>None</td><td>in 24.6 hours of speech, music, traffic and household sound</td></tr>
+  </tbody></table>
+  <h3>What this does not tell you</h3><p>These were recordings, not live microphones. Your microphone, your street and your birds may give a worse result. Outside Europe and North America it has not been tested at all.</p>
+  <h3>When it is wrong</h3><p>Press <b>Not this bird</b>, on the card under the stage or in the programme. The bird leaves the stage, the programme, the playbill and the replay, and stays off for the rest of the day.</p>
+  <p class="fine">Experts marked which birds are in the recordings: <a href="https://doi.org/10.5281/zenodo.14191524" target="_blank" rel="noreferrer">WABAD</a> (Germany, Sweden, Ukraine and the USA) and <a href="https://doi.org/10.5281/zenodo.4656848" target="_blank" rel="noreferrer">Powdermill Nature Reserve</a>. Some come from places we had used in earlier tests, on other mornings.</p>
+</dialog>
+
+<dialog id="settings" class="right" aria-labelledby="h-settings"><button class="shut">Close</button>
+  <h2 id="h-settings">Settings</h2>
+  <h3>Place</h3><p>The place and week decide which birds are likely, and where the sun is. Now: <b id="place"></b>.</p>
+  <div class="row"><button id="locate">Use this device’s location</button><label>or <select id="zone" aria-label="Nearest place"></select></label></div><p id="placenote" role="status"></p>
+  <h3>Sound</h3><p>Listening happens on this device. No sound is sent anywhere, and only the last three seconds are held while the page listens.</p>
+  <label class="check"><input type="checkbox" id="keepsound"> Keep a few seconds of each bird for today’s replay. These clips may contain voices. They stay in this tab and are gone when you close it.</label>
+  <h3>Screen</h3><div class="row"><button id="full">Fill the screen</button><button id="erase">Erase every bird and day</button></div>
+  <h3>Good to know</h3><p>A bird song played on a phone or a television sounds like a bird to Songbill too. When Songbill is unsure, nobody comes on stage, so about one clearly audible bird in three is missed.</p>
+  <details><summary>Credits and licences</summary>
+    <p>Idea inspired by <a href="https://github.com/arnegiacomo/fugleramme" target="_blank" rel="noreferrer">Fugleramme</a> by arnegiacomo. Its art, layout and text are not used here.</p>
+    <p>Listening: BirdNET+ V3.0 and BirdNET Geomodel V4.1 by the K. Lisa Yang Center for Conservation Bioacoustics, Cornell Lab of Ornithology, and Chemnitz University of Technology, <a href="licences.txt" target="_blank">Apache 2.0</a>. The model files are by Mario Lasseck, Maximilian Eibl, Holger Klinck and Stefan Kahl. The weights were changed for this page: extra outputs removed and numbers stored in 4 bits. Songbill is not made or endorsed by them.</p>
+    <p>Sample dawn, Poland: from <a href="https://doi.org/10.5281/zenodo.14191524" target="_blank" rel="noreferrer">WABAD: A World Annotated Bird Acoustic Dataset</a> by Cristian Pérez-Granados, Esther Sebastián-González and contributors, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>. Cut to 50 seconds, evened out in volume, faded and compressed. The beaks are timed from its expert marks.</p>
+    <p>Sample dawn, Pennsylvania: from <a href="https://doi.org/10.5281/zenodo.4656848" target="_blank" rel="noreferrer">recordings at Powdermill Nature Reserve</a> by Lauren M. Chronister, Tessa A. Rhinehart, Aidan Place and Justin Kitzes, CC0. Changed in the same way.</p>
+    <p>Type: Elsie Swash Caps and Alegreya Sans, SIL Open Font Licence. Code: three.js and ONNX Runtime Web, MIT.</p>
+    <p>Portraits, cut and jointed from old plates:</p><ul id="plates"></ul></details>
+</dialog>
+<audio id="sound" preload="none"></audio>
+<noscript>Songbill needs JavaScript to run its theatre.</noscript>
+</body>
+</html>

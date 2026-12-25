@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><title>songbill safari check</title><script type="module">
+// Dev only: the shipped ear in real Safari, on the sample recording. Reports to /report.
+const out = { errors: [], top: [] }, w = new Worker('build/ear.worker.js', { type: 'module' }), ask = (m, t, x = []) => new Promise((ok, no) => { w.onmessage = ({ data: d }) => { if (d.type === t) ok(d); else if (d.type === 'error') no(new Error(d.where + ': ' + d.message)); }; w.postMessage(m, x); });
+try { out.threads = (await ask({ type: 'open', base: new URL('.', location.href).href, threads: 4 }, 'ready')).threads; const n = await (await fetch('names.json')).json(), b = await new OfflineAudioContext(1, 96000, 32000).decodeAudioData(await (await fetch('sample/pennsylvania.mp3')).arrayBuffer()), x = b.getChannelData(0); out.ms = [];
+  for (let i = 0; i < 20; i++) { const m = await ask({ type: 'hear', audio: x.slice(i * 32000, i * 32000 + 96000) }, 'heard'), k = m.sc.indexOf(Math.max(...m.sc)); out.ms.push(Math.round(m.ms)); out.top.push(n.en[n.ix.indexOf(m.ix[k])] + ' ' + m.sc[k]?.toFixed(2)); } } catch (e) { out.errors.push(String(e)); }
+await fetch('/report', { method: 'POST', body: JSON.stringify(out) });
+</script>

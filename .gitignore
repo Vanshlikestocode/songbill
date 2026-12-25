@@ -1,0 +1,12 @@
+node_modules
+dist
+review
+public/build
+public/bench
+public/model
+public/ort/*.wasm
+.vercel
+.DS_Store
+__pycache__
+.env*
+BRIEF.md

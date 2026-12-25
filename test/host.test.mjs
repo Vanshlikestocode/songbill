@@ -1,0 +1,2 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs';
+test('the host sends what four listening threads need, on every file', () => { const all = JSON.parse(readFileSync(new URL('../vercel.json', import.meta.url))).headers.find((h) => h.source === '/(.*)').headers, get = (k) => all.find((h) => h.key === k)?.value; assert.equal(get('Cross-Origin-Opener-Policy'), 'same-origin'); assert.equal(get('Cross-Origin-Embedder-Policy'), 'require-corp'); assert.match(get('Permissions-Policy'), /microphone=\(self\)/); });

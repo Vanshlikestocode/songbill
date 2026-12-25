@@ -1,0 +1,2 @@
+import { chromium } from 'playwright';
+const b = await chromium.launch({ channel: process.argv[3] || undefined, args: ['--mute-audio'] }), p = await b.newPage(); await p.goto('http://localhost:5959/bench.html?' + (process.argv[2] || '')); await p.waitForFunction("document.title==='done'||document.title==='failed'", null, { timeout: 110000 }); console.log(await p.innerText('body')); await b.close();

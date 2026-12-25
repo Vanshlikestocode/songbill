@@ -1,0 +1,212 @@
+{
+"robin": {
+"name": "European Robin",
+"sci": "Erithacus rubecula",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Erithacus_rubecula_1869.jpg",
+"licence": "Public domain"
+},
+"blackbird": {
+"name": "Common Blackbird",
+"sci": "Turdus merula",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_23.jpg",
+"licence": "Public domain"
+},
+"blackcap": {
+"name": "Eurasian Blackcap",
+"sci": "Sylvia atricapilla",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_2_26.jpg",
+"licence": "Public domain"
+},
+"bluebird": {
+"name": "Eastern Bluebird",
+"sci": "Sialia sialis",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_3_27.jpg",
+"licence": "Public domain"
+},
+"baltimoreoriole": {
+"name": "Baltimore Oriole",
+"sci": "Icterus galbula",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_3_34.jpg",
+"licence": "Public domain"
+},
+"bluetit": {
+"name": "Eurasian Blue Tit",
+"sci": "Cyanistes caeruleus",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_14.jpg",
+"licence": "Public domain"
+},
+"cardinal": {
+"name": "Northern Cardinal",
+"sci": "Cardinalis cardinalis",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_3_37.jpg",
+"licence": "Public domain"
+},
+"chaffinch": {
+"name": "Eurasian Chaffinch",
+"sci": "Fringilla coelebs",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_32.jpg",
+"licence": "Public domain"
+},
+"chiffchaff": {
+"name": "Common Chiffchaff",
+"sci": "Phylloscopus collybita",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_2_29.jpg",
+"licence": "Public domain"
+},
+"cuckoo": {
+"name": "Common Cuckoo",
+"sci": "Cuculus canorus",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_2_05.jpg",
+"licence": "Public domain"
+},
+"goldfinch": {
+"name": "European Goldfinch",
+"sci": "Carduelis carduelis",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_34.jpg",
+"licence": "Public domain"
+},
+"greatspotted": {
+"name": "Great Spotted Woodpecker",
+"sci": "Dendrocopos major",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_3_16.jpg",
+"licence": "Public domain"
+},
+"greattit": {
+"name": "Great Tit",
+"sci": "Parus major",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_12.jpg",
+"licence": "Public domain"
+},
+"greenfinch": {
+"name": "European Greenfinch",
+"sci": "Chloris chloris",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_35.jpg",
+"licence": "Public domain"
+},
+"housesparrow": {
+"name": "House Sparrow",
+"sci": "Passer domesticus",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_3_50.jpg",
+"licence": "Public domain"
+},
+"jay": {
+"name": "Eurasian Jay",
+"sci": "Garrulus glandarius",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_07.jpg",
+"licence": "Public domain"
+},
+"mockingbird": {
+"name": "Northern Mockingbird",
+"sci": "Mimus polyglottos",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_2_14.jpg",
+"licence": "Public domain"
+},
+"nuthatch": {
+"name": "Eurasian Nuthatch",
+"sci": "Sitta europaea",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_2_10.jpg",
+"licence": "Public domain"
+},
+"songthrush": {
+"name": "Song Thrush",
+"sci": "Turdus philomelos",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_2_16.jpg",
+"licence": "Public domain"
+},
+"starling": {
+"name": "Common Starling",
+"sci": "Sturnus vulgaris",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_29.jpg",
+"licence": "Public domain"
+},
+"woodpigeon": {
+"name": "Common Wood Pigeon",
+"sci": "Columba palumbus",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_48.jpg",
+"licence": "Public domain"
+},
+"wren": {
+"name": "Eurasian Wren",
+"sci": "Nannus troglodytes",
+"by": "J. G. Keulemans, Onze vogels in huis en tuin, 1869-76",
+"url": "https://commons.wikimedia.org/wiki/File:Keulemans_Onze_vogels_1_19.jpg",
+"licence": "Public domain"
+},
+"carolinawren": {
+"name": "Carolina Wren",
+"sci": "Thryothorus ludovicianus",
+"by": "J. J. Audubon, The Birds of America, 1827-38",
+"url": "https://commons.wikimedia.org/wiki/File:78_Great_Carolina_Wren.jpg",
+"licence": "Public domain"
+},
+"songsparrow": {
+"name": "Song Sparrow",
+"sci": "Melospiza melodia",
+"by": "J. J. Audubon, The Birds of America, 1827-38",
+"url": "https://commons.wikimedia.org/wiki/File:25_Song_Sparrow.jpg",
+"licence": "Public domain"
+},
+"americanrobin": {
+"name": "American Robin",
+"sci": "Turdus migratorius",
+"by": "Heinrich von Kittlitz, 1832",
+"url": "https://commons.wikimedia.org/wiki/File:Turdus_migratorius_1832.jpg",
+"licence": "Public domain"
+},
+"redwinged": {
+"name": "Red-winged Blackbird",
+"sci": "Agelaius phoeniceus",
+"by": "Carl Wilhelm Hahn, in Iconographia Zoologica, University of Amsterdam",
+"url": "https://commons.wikimedia.org/wiki/File:Agelaius_phoeniceus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15800249.tif",
+"licence": "Public domain"
+},
+"bluejay": {
+"name": "Blue Jay",
+"sci": "Cyanocitta cristata",
+"by": "François-Nicolas Martinet, in Iconographia Zoologica, University of Amsterdam",
+"url": "https://commons.wikimedia.org/wiki/File:Cyanurus_cristatus_-_1700-1880_-_Print_-_Iconographia_Zoologica_-_Special_Collections_University_of_Amsterdam_-_UBA01_IZ15700029.tif",
+"licence": "Public domain"
+},
+"chickadee": {
+"name": "Black-capped Chickadee",
+"sci": "Poecile atricapillus",
+"by": "Allen & Ginter card, Metropolitan Museum of Art",
+"url": "https://commons.wikimedia.org/wiki/File:Chickadee,_from_the_Birds_of_America_series_(N37)_for_Allen_%26_Ginter_Cigarettes_MET_DP838971.jpg",
+"licence": "CC0"
+},
+"mourningdove": {
+"name": "Mourning Dove",
+"sci": "Zenaida macroura",
+"by": "J. J. Audubon, The Birds of America, 1827-38",
+"url": "https://commons.wikimedia.org/wiki/File:17_Carolina_Turtle_Dove.jpg",
+"licence": "Public domain"
+},
+"americangoldfinch": {
+"name": "American Goldfinch",
+"sci": "Spinus tristis",
+"by": "J. J. Audubon, The Birds of America, 1827-38",
+"url": "https://commons.wikimedia.org/wiki/File:33_American_Goldfinch.jpg",
+"licence": "Public domain"
+}
+}
