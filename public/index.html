@@ -16,8 +16,8 @@
   <div id="front">
     <section id="start" class="slide">
       <div id="pitch"><h1 id="title">Songbill</h1><p id="lead">When a bird sings outside your window, it comes on stage and sings along.</p></div>
-      <div class="row"><button id="listen" class="main">Listen at my window</button><button id="hear">Hear the sample dawn</button></div>
-      <p class="fine">Sound stays on this device and is not kept. The first time fetches 90 MB. In tests on recordings, 94.5% of birds shown were right; our target was 95%. <button id="opentruth" class="link">See the test</button>. Place: <b id="near">your area</b>. <button id="changeplace" class="link">Change</button></p>
+      <div class="row"><button disabled id="listen" class="main">Listen at my window</button><button disabled id="hear">Hear the sample dawn</button></div>
+      <p class="fine">Sound stays on this device and is not kept. The first time fetches 90 MB. In tests on recordings, 94.5% of birds shown were right; our target was 95%. <button disabled id="opentruth" class="link">See the test</button>. Place: <b id="near">your area</b>. <button disabled id="changeplace" class="link">Change</button></p>
     </section>
     <section id="slip" class="slide" hidden aria-live="polite">
       <div id="who"><p id="over"></p><h2 id="name"></h2><p><i id="sub"></i><span id="no">. No portrait yet, so a plain shape stands in</span></p><button id="not" class="small">Not this bird</button></div>
@@ -27,7 +27,7 @@
 </main>
 <footer>
   <div id="sounding"><b id="tag">Sample</b><canvas id="strip" aria-hidden="true"></canvas><p id="status" role="status">Setting the stage</p></div>
-  <nav aria-label="Songbill"><button id="stop" hidden>Stop</button><button id="openprogramme">Programme</button><button id="openbill">Playbill</button><button id="opensettings">Settings</button></nav>
+  <nav aria-label="Songbill"><button id="stop" hidden>Stop</button><button disabled id="openprogramme">Programme</button><button disabled id="openbill">Playbill</button><button disabled id="opensettings">Settings</button></nav>
 </footer>
 
 <dialog id="programme" class="left" aria-labelledby="h-programme"><button class="shut">Close</button>

@@ -37,7 +37,7 @@ async function flat(b) { const c = $('still'), o = el('canvas', { width: c.width
 // ---- the sample dawn: a real recording with the birds named by people, always marked Sample
 const SAMPLE = place.lon < -30 && place.lat > 12 ? { file: 'pennsylvania', where: 'Pennsylvania, 27 April 2018', t: '2018-04-27T10:20Z', lat: 40, lon: -79.3 } : { file: 'poland', where: 'Poland, 20 April 2021', t: '2021-04-20T03:55Z', lat: 52.7, lon: 23.9 };
 async function playSample(loud) {
-  mode = 'sample'; theatre?.clear(); caption(null); $('tag').textContent = 'Sample'; document.body.dataset.mode = 'sample'; say(`Sample dawn: ${SAMPLE.where}`); light(new Date(SAMPLE.t), SAMPLE);
+  mode = 'sample'; theatre?.clear(); caption(null); $('tag').textContent = 'Sample'; document.body.dataset.mode = 'sample'; if (!$('listen').disabled) say(`Sample dawn: ${SAMPLE.where}`); light(new Date(SAMPLE.t), SAMPLE);
   const run = (sample = { t: 0, in: new Set(), loud, ...(await json(`sample/${SAMPLE.file}.json`)) }); $('hear').textContent = loud ? 'Stop the sound' : 'Hear the sample dawn'; if (!loud) return void quietSample();
   $('sound').src = `sample/${SAMPLE.file}.mp3`; await $('sound').play().catch(() => { if (run === sample) { run.loud = false; $('hear').textContent = 'Hear the sample dawn'; say('The sound would not start. Check the volume, then try again.'); } });
 }
@@ -146,5 +146,6 @@ $('full').hidden = !document.fullscreenEnabled; $('full').onclick = () => { $('s
 $('erase').onclick = (e) => { if (e.target.dataset.sure) { diary.clear(); clips.clear(); e.target.dataset.sure = ''; e.target.textContent = 'Erased'; } else { e.target.dataset.sure = '1'; e.target.textContent = 'Erase every bird and day? Press again'; } };
 json('birds/credits.json').then((c) => $('plates').replaceChildren(...Object.values(c).map((b) => el('li', {}, el('a', { href: b.url, target: '_blank', rel: 'noreferrer', textContent: b.name }), `: ${b.by}. ${b.licence}.`))));
 
+for (const b of document.querySelectorAll('button:disabled')) b.disabled = false; // they start disabled so an early press is not lost
 where(); $('near').textContent = place.guessed ? `near ${place.name}` : place.name; playSample(false); requestAnimationFrame(frame); document.body.classList.add('ready');
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});

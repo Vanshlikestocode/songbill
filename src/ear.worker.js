@@ -3,13 +3,14 @@ import * as ort from 'onnxruntime-web/wasm';
 let birds, place, base;
 const CACHE = 'songbill-ear-1';
 
+const STALL = 30e3, soon = (p) => new Promise((ok, no) => { const t = setTimeout(() => no(new Error('download stalled')), STALL); p.then(ok, no).finally(() => clearTimeout(t)); });
 // packed files are kept in the browser's own cache, so the second visit works offline
 async function bytes(name, tell) {
   const url = base + 'ear/' + name + '.bin', store = await self.caches?.open(CACHE).catch(() => null); let r = await store?.match(url);
   if (!r) {
-    r = await fetch(url); if (!r.ok) throw new Error(`${name}: ${r.status}`);
+    r = await soon(fetch(url)); if (!r.ok) throw new Error(`${name}: ${r.status}`);
     const total = +r.headers.get('content-length') || 0, out = [], rd = r.body.getReader(); let n = 0;
-    for (;;) { const { done, value } = await rd.read(); if (done) break; out.push(value); n += value.length; tell?.(n, total); }
+    for (;;) { const { done, value } = await soon(rd.read()); if (done) break; out.push(value); n += value.length; tell?.(n, total); }
     if (total && !r.headers.get('content-encoding') && n !== total) throw new Error('download was cut short');
     const all = new Blob(out); await store?.put(url, new Response(all, { headers: { 'content-type': 'application/octet-stream' } })).catch(() => {}); r = new Response(all);
   }
