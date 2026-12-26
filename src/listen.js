@@ -11,7 +11,7 @@ export class Ear {
       w.onmessage = ({ data: m }) => {
         if (m.type === 'progress') this.on.progress(m.n, m.total); else if (m.type === 'ready') { this.open = true; this.setPlace(this.at); }
         else if (m.type === 'place') { this.rule.setPlace(m.scores); this.ready = true; ok(); }
-        else if (m.type === 'heard') { this.busy = false; this.ms = m.ms; if (this.sound) this.on.heard(this.rule.push(m.ix, m.sc), this.rule.adj); }
+        else if (m.type === 'heard') { this.busy = false; this.ms = this.ms ? this.ms * 0.8 + m.ms * 0.2 : m.ms; if (this.sound) this.on.heard(this.rule.push(m.ix, m.sc), this.rule.adj); }
         else if (m.type === 'error') { if (m.where === 'hear') { this.busy = false; this.on.fault(m.message); } else no(new Error(m.message)); }
       };
       w.postMessage({ type: 'open', base: new URL('.', location.href).href, threads: 4 });

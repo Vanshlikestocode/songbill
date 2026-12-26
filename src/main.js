@@ -63,6 +63,7 @@ function heard(list, adj) {
     if (theatre && !theatre.has(b.sci)) theatre.enter(b.sci, b.id, b.shade, { ...b, i, note: noteAct }).then((a) => a && mode === 'listen' && caption({ ...b, over })); else if (news || !shown || t - shown.at > 6000) caption({ ...b, over: shown?.sci === b.sci ? shown.over.replace(/^Last heard.*/, 'Sounds like') : over });
   }
   if (diary.full) return say('Listening, but this browser has no room left to keep the programme.');
+  if (ear.ms > 1000) return say('This device is running behind, so birds may be missed. Closing other apps can help.'); // slower than one check a second skips sound
   say(theatre?.on.size || shown ? 'Listening' : 'Listening. The stage stays empty until a bird sings.');
 }
 function noteAct(a) { const t = Date.now(); diary.act({ sci: a.sci, name: a.name, id: a.id, shade: a.shade, t, env: a.env }); if (!keepSound) return; const parts = taping.get(a.k); taping.delete(a.k); if (parts) { const x = new Float32Array(CLIP); let n = 0; for (const p of parts.slice(-80)) { x.set(p, n); n += p.length; } clips.set(t, x); if (clips.size > 12) clips.delete(clips.keys().next().value); } }
